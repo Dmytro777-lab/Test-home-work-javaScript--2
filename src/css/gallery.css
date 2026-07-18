@@ -1,0 +1,33 @@
+.gallery-container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+.gallery {
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.gallery-item {
+  width: 360px;
+  height: 200px;
+}
+
+.gallery-image {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+
+  transition: transform 400ms ease-in-out;
+}
+
+.gallery-image:hover {
+  transform: scale(1.05);
+}
+
+.gallery-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
