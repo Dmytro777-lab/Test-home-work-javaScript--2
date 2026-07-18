@@ -5,14 +5,46 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Form</title>
-    <script type="module" crossorigin src="/Test-home-work-javaScript--2/assets/modulepreload-polyfill-B5Qt9EMX.js"></script>
-    <link rel="stylesheet" crossorigin href="/Test-home-work-javaScript--2/assets/styles-DvPDDfy5.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:wght@700&family=Roboto:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/test-goit-advancedjs-hw-01/2-form.js"></script>
+    <link rel="modulepreload" crossorigin href="/test-goit-advancedjs-hw-01/assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="stylesheet" crossorigin href="/test-goit-advancedjs-hw-01/assets/styles-DiIP2qkc.css">
   </head>
   <body>
     <main>
       <div class="container">
         <a class="back-link" href="./index.html">Go back</a>
         <h1 class="main-title">Form</h1>
+      </div>
+      <div class="feedback-container">
+        <form class="feedback-form" autocomplete="off">
+          <label class="feedback-email-text">
+            Email
+            <input
+              class="feedback-email-input"
+              type="email"
+              name="email"
+              autofocus
+            />
+          </label>
+
+          <label class="feedback-message-text">
+            Message
+            <textarea
+              class="feedback-message-input"
+              name="message"
+              rows="8"
+            ></textarea>
+          </label>
+
+          <button class="feedback-btn" type="submit">Submit</button>
+        </form>
       </div>
     </main>
   </body>
